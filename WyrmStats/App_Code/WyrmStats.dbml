@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="WyrmStats" Class="WyrmStatsDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="WebSettings" ConnectionString="Data Source=.\SQLEXPRESS;Initial Catalog=WyrmStats;User ID=WyrmAuth" SettingsObjectName="System.Configuration.ConfigurationManager.ConnectionStrings" SettingsPropertyName="WyrmStatsConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="Expenses.Expense" Member="Expenses">
+    <Type Name="Expense">
+      <Column Name="ExpenseDate" Type="System.DateTime" DbType="Date NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ExpenseItem" Type="System.String" DbType="VarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ExpenseCategory" Type="System.Byte" DbType="TinyInt NOT NULL" CanBeNull="false" />
+      <Column Name="ExpenseAmount" Type="System.Decimal" DbType="Money" CanBeNull="true" />
+      <Column Name="ExpensePerson" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Association Name="Category_Expense" Member="Category" ThisKey="ExpenseCategory" OtherKey="CategoryID" Type="Category" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="Expenses.vwAll_Expenses" Member="vwAll_Expenses">
+    <Type Name="vwAll_Expense">
+      <Column Name="ExpenseDate" Type="System.DateTime" DbType="Date NOT NULL" CanBeNull="false" />
+      <Column Name="ExpenseItem" Type="System.String" DbType="VarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="CategoryName" Type="System.String" DbType="VarChar(15)" CanBeNull="true" />
+      <Column Name="ExpenseAmount" Type="System.Decimal" DbType="Money" CanBeNull="true" />
+      <Column Name="ExpensePerson" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CategoryIsQOL" Type="System.Boolean" DbType="bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="Expenses.vwYTD_Expenses" Member="vwYTD_Expenses">
+    <Type Name="vwYTD_Expense">
+      <Column Name="ExpenseDate" Type="System.DateTime" DbType="Date NOT NULL" CanBeNull="false" />
+      <Column Name="ExpenseItem" Type="System.String" DbType="VarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="CategoryName" Type="System.String" DbType="VarChar(15)" CanBeNull="true" />
+      <Column Name="ExpenseAmount" Type="System.Decimal" DbType="Money" CanBeNull="true" />
+      <Column Name="ExpensePerson" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="Expenses.vwLunchesByMonth" Member="vwLunchesByMonths">
+    <Type Name="vwLunchesByMonth">
+      <Column Name="Month" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Year" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TotalAmount" Type="System.Decimal" DbType="Money" CanBeNull="true" />
+      <Column Name="AverageAmount" Type="System.Decimal" DbType="Money" CanBeNull="true" />
+      <Column Name="ExpensePerson" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="Expenses.Budget" Member="Budgets">
+    <Type Name="Budget">
+      <Column Name="ExpensePerson" Type="System.String" DbType="VarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="BudgetBalance" Type="System.Decimal" DbType="Decimal(10,2)" CanBeNull="true" />
+      <Column Name="BudgetGrowth" Type="System.Decimal" DbType="Decimal(10,2)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="Expenses.Category" Member="Categories">
+    <Type Name="Category">
+      <Column Name="CategoryID" Type="System.Byte" DbType="TinyInt NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="CategoryName" Type="System.String" DbType="VarChar(25)" CanBeNull="true" />
+      <Column Name="CategoryIsQOL" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Association Name="Category_Expense" Member="Expenses" ThisKey="CategoryID" OtherKey="ExpenseCategory" Type="Expense" />
+    </Type>
+  </Table>
+  <Function Name="dbo.sp_deleteExpense" Method="sp_deleteExpense">
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="item" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="user" Type="System.String" DbType="VarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.sp_updateExpense" Method="sp_updateExpense">
+    <Parameter Name="newDate" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="oldDate" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="oldItem" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="newItem" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="category" Type="System.Byte" DbType="TinyInt" />
+    <Parameter Name="amount" Type="System.Decimal" DbType="Money" />
+    <Parameter Name="user" Type="System.String" DbType="VarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.sp_queryExpense" Method="sp_queryExpense">
+    <Parameter Name="category" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="user" Type="System.String" DbType="VarChar(50)" />
+    <ElementType Name="sp_queryExpenseResult">
+      <Column Name="Year" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Month" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Total" Type="System.Decimal" DbType="Money" CanBeNull="true" />
+      <Column Name="Average" Type="System.Decimal" DbType="Money" CanBeNull="true" />
+    </ElementType>
+  </Function>
+</Database>

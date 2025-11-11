@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="WyrmStats">
+  <DataContextMoniker Name="/WyrmStatsDataContext" />
+  <nestedChildShapes>
+    <classShape Id="930b54e2-6d3f-4598-8a39-9ddd0912c701" absoluteBounds="3.5, 0.875, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/WyrmStatsDataContext/Expense" />
+      <nestedChildShapes>
+        <elementListCompartment Id="99affacb-dd43-4577-bb50-86bfb505436e" absoluteBounds="3.515, 1.335, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="9b91e726-89a7-4cdd-bbb5-2ff18cd7a1f9" absoluteBounds="0.75, 3.75, 2, 1.9631982421874996">
+      <DataClassMoniker Name="/WyrmStatsDataContext/vwAll_Expense" />
+      <nestedChildShapes>
+        <elementListCompartment Id="dd886ab2-37f9-46b2-bf53-50292e5ab177" absoluteBounds="0.765, 4.21, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="735ffb85-97fa-4dea-a17b-9205c2ea3a86" absoluteBounds="3.75, 3.75, 2, 1.7708968098958327">
+      <DataClassMoniker Name="/WyrmStatsDataContext/vwYTD_Expense" />
+      <nestedChildShapes>
+        <elementListCompartment Id="abd9cb17-8a1e-4a9d-9469-9aab1bf64989" absoluteBounds="3.765, 4.21, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a879eecc-5810-471a-aea5-7263754b1f37" absoluteBounds="6.75, 0.75, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/WyrmStatsDataContext/vwLunchesByMonth" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4e722bc4-3bd8-455a-8c5c-4c1bb84305f3" absoluteBounds="6.765, 1.21, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="7975a1e4-bd5b-417e-b6ed-2e783ef0bdc2" absoluteBounds="6.375, 3.375, 2, 1.3862939453125">
+      <DataClassMoniker Name="/WyrmStatsDataContext/Budget" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ae91c850-4d09-481f-9dd5-f011e90aaae7" absoluteBounds="6.39, 3.835, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c5143499-c8de-4959-a585-810491ccc806" absoluteBounds="0.5, 0.625, 2, 1.3862939453125">
+      <DataClassMoniker Name="/WyrmStatsDataContext/Category" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9c09ed3a-3782-48f4-8990-48bcf6964bec" absoluteBounds="0.51500000000000012, 1.085, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.5 : 1.44314697265625); (3.5 : 1.44314697265625)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/WyrmStatsDataContext/Category/Category_Expense" />
+      <nodes>
+        <classShapeMoniker Id="c5143499-c8de-4959-a585-810491ccc806" />
+        <classShapeMoniker Id="930b54e2-6d3f-4598-8a39-9ddd0912c701" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34221.43
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "WyrmStats", ".", "{FC172B0C-4851-417B-BEA7-CC7FDD4BB92C}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/WyrmStats"
+		Debug.AspNetCompiler.PhysicalPath = "..\WyrmStats\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\WyrmStats\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/WyrmStats"
+		Release.AspNetCompiler.PhysicalPath = "..\WyrmStats\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\WyrmStats\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "60691"
+		SlnRelativePath = "..\WyrmStats\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC172B0C-4851-417B-BEA7-CC7FDD4BB92C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC172B0C-4851-417B-BEA7-CC7FDD4BB92C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EA3004B9-7C5E-4326-95B8-35651B0E3C0B}
+	EndGlobalSection
+EndGlobal

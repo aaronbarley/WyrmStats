@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="WyrmAuth">
+  <DataContextMoniker Name="/WyrmAuthDataContext" />
+  <nestedChildShapes>
+    <classShape Id="d00cccf7-2863-4079-b917-ea82f47b300b" absoluteBounds="5.125, 0.875, 2, 1.26050048828125">
+      <DataClassMoniker Name="/WyrmAuthDataContext/WyrmStat" />
+      <nestedChildShapes>
+        <elementListCompartment Id="833f214a-80bc-457a-b19e-28392633c2e6" absoluteBounds="5.14, 1.335, 1.9700000000000002, 0.70050048828125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

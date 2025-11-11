@@ -1,0 +1,45 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="ExpensesMaster.master.cs" Inherits="ExpensesMaster" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head id="Head1" runat="server">
+    <title></title>
+    <link href="~/Styles/Site.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="Form1" runat="server">
+    <div class="page">
+        <div class="header">
+            <div class="title" style="width:100%">
+                <table style="width:100%">
+                    <tr>
+                        <td><a href="Default.aspx"><h1>WyrmStats</h1></a></td>
+                        <td style="text-align:right;"><h2><asp:Literal ID="lblUser" runat="server" /></h2></td>
+                    </tr>
+                </table>
+            </div>
+            <div class="clear hideSkiplink">
+                <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu" EnableViewState="false" IncludeStyleBlock="false" Orientation="Horizontal">
+                    <Items>
+                        <asp:MenuItem NavigateUrl="~/Default.aspx" Text="Home"/>
+                        <asp:MenuItem NavigateUrl="~/Expenses.aspx" Text="Expenses"/>
+                    </Items>
+                </asp:Menu>
+            </div>
+        </div>
+        <div class="main">
+            <p><a href="Expenses.aspx">Expenses Home</a> | <a href="AddExpense.aspx">Add Expense</a> | <a href="EditExpenses.aspx">Edit Expenses</a> | <a href="ExpenseViews.aspx">Detailed Views</a> | <a href="UpdateBudget.aspx">Update Budget</a> | <a href="CategoryUpdates.aspx">Category Updates</a></p>
+            <asp:ContentPlaceHolder ID="MainContent" runat="server"/>
+        </div>
+        <div class="clear">
+        </div>
+    </div>
+    <div class="footer">
+        
+    </div>
+    </form>
+</body>
+</html>

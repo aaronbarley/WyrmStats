@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\drago\\Documents\\Visual Studio 2022\\WyrmStats\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC172B0C-4851-417B-BEA7-CC7FDD4BB92C}|C:\\Users\\drago\\Documents\\Visual Studio 2022\\WyrmStats|c:\\users\\drago\\documents\\visual studio 2022\\wyrmstats\\addexpense.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC172B0C-4851-417B-BEA7-CC7FDD4BB92C}|C:\\Users\\drago\\Documents\\Visual Studio 2022\\WyrmStats|solutionrelative:addexpense.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC172B0C-4851-417B-BEA7-CC7FDD4BB92C}|C:\\Users\\drago\\Documents\\Visual Studio 2022\\WyrmStats|C:\\Users\\drago\\Documents\\Visual Studio 2022\\WyrmStats\\expenses.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC172B0C-4851-417B-BEA7-CC7FDD4BB92C}|C:\\Users\\drago\\Documents\\Visual Studio 2022\\WyrmStats|solutionrelative:expenses.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddExpense.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\drago\\Documents\\Visual Studio 2022\\WyrmStats\\AddExpense.aspx.cs",
+              "RelativeDocumentMoniker": "AddExpense.aspx.cs",
+              "ToolTip": "C:\\Users\\drago\\Documents\\Visual Studio 2022\\WyrmStats\\AddExpense.aspx.cs",
+              "RelativeToolTip": "AddExpense.aspx.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T14:10:58.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Expenses.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\drago\\Documents\\Visual Studio 2022\\WyrmStats\\Expenses.aspx.cs",
+              "RelativeDocumentMoniker": "Expenses.aspx.cs",
+              "ToolTip": "C:\\Users\\drago\\Documents\\Visual Studio 2022\\WyrmStats\\Expenses.aspx.cs",
+              "RelativeToolTip": "Expenses.aspx.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-23T21:45:24.43Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
